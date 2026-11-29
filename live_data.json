@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-11-28 21:24:52 UTC",
+    "timestamp": "2026-11-29 02:22:37 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "2nd Test, Day 2, Hagley Oval, Christchurch"
+                "current_score": "2nd Test, Day 3, Hagley Oval, Christchurch"
             },
             "latest_commentary": {
                 "ball_event": [
+                    "Day 3 - Session 2: NZ lead by 132 runs",
                     "by 6 wickets",
+                    "39th T20, Karen Rolton Oval, Adelaide, South Australia",
                     "by 2 runs",
-                    "by 5 wickets",
-                    "2nd Youth T20, ENGW-U19 vs INDW-U19",
-                    "by 8 wickets"
+                    "by 5 wickets"
                 ]
             }
         }
