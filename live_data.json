@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-11-30 09:13:36 UTC",
+    "timestamp": "2026-11-30 22:32:28 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "2nd Test, Day 4, Hagley Oval, Christchurch"
+                "current_score": "2nd Test, Day 5, Hagley Oval, Christchurch"
             },
             "latest_commentary": {
                 "ball_event": [
-                    "by 4 wickets",
-                    "by 3 runs",
-                    "by 1 wicket",
+                    "Day 5 - Session 1: IND needs 282 runs to win",
                     "South Africa",
-                    "Knockout T20, WBBL 2026"
+                    "by 4 wickets",
+                    "Knockout T20, WBBL 2026",
+                    "by 7 wickets"
                 ]
             }
         }
