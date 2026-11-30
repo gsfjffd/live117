@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-11-29 18:52:36 UTC",
+    "timestamp": "2026-11-30 00:55:27 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "2nd Test, Day 3, Hagley Oval, Christchurch"
+                "current_score": "2nd Test, Day 4, Hagley Oval, Christchurch"
             },
             "latest_commentary": {
                 "ball_event": [
-                    "Day 3 - Session 3: NZ lead by 243 runs",
                     "by 4 wickets",
                     "by 3 runs",
                     "by 1 wicket",
-                    "by 2 wickets"
+                    "by 2 wickets",
+                    "by 8 wickets"
                 ]
             }
         }
