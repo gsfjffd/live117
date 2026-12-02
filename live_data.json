@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-01 11:09:10 UTC",
+    "timestamp": "2026-12-02 08:55:43 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "Knockout T20, Junction Oval, Melbourne"
+                "current_score": "5th T20I, Manuka Oval, Canberra"
             },
             "latest_commentary": {
                 "ball_event": [
-                    "Knockout T20, Junction Oval, Melbourne",
-                    "21 runs needed in 12 balls",
-                    "by 4 wickets",
-                    "by 7 wickets",
-                    "3rd Youth T20, ENGW-U19 vs INDW-U19"
+                    "by 6 wickets",
+                    "Knockout T20, WBBL 2026",
+                    "by 9 wickets",
+                    "3rd Youth T20, ENGW-U19 vs INDW-U19",
+                    "by 1 wicket"
                 ]
             }
         }
