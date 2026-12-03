@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-02 08:55:43 UTC",
+    "timestamp": "2026-12-03 10:50:26 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "5th T20I, Manuka Oval, Canberra"
+                "current_score": "18th First Class, Day 1, Adelaide Oval, Adelaide"
             },
             "latest_commentary": {
                 "ball_event": [
+                    "by 33 runs",
                     "by 6 wickets",
-                    "Knockout T20, WBBL 2026",
-                    "by 9 wickets",
-                    "3rd Youth T20, ENGW-U19 vs INDW-U19",
-                    "by 1 wicket"
+                    "by 5 wickets",
+                    "4th Youth T20, ENGW-U19 vs INDW-U19",
+                    "South Africa A"
                 ]
             }
         }
