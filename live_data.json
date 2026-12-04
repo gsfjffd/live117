@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-03 10:50:26 UTC",
+    "timestamp": "2026-12-04 07:17:39 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "18th First Class, Day 1, Adelaide Oval, Adelaide"
+                "current_score": "in Super Over"
             },
             "latest_commentary": {
                 "ball_event": [
-                    "by 33 runs",
-                    "by 6 wickets",
-                    "by 5 wickets",
-                    "4th Youth T20, ENGW-U19 vs INDW-U19",
-                    "South Africa A"
+                    "162 runs needed in 120 balls",
+                    "202 runs needed in 117 balls",
+                    "South Africa",
+                    "by 4 wickets",
+                    "4th Youth T20, ENGW-U19 vs INDW-U19"
                 ]
             }
         }
