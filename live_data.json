@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-06 02:28:15 UTC",
+    "timestamp": "2026-12-06 10:42:06 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "18th First Class, Day 4, Adelaide Oval, Adelaide"
+                "current_score": "Live Match Running"
             },
             "latest_commentary": {
                 "ball_event": [
-                    "by 6 wickets",
                     "by 1 wicket",
                     "by 8 wickets",
                     "5th Youth T20, ENGW-U19 vs INDW-U19",
-                    "South Africa A"
+                    "by 7 wickets",
+                    "by 6 wickets"
                 ]
             }
         }
