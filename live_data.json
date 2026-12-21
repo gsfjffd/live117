@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-20 21:38:04 UTC",
+    "timestamp": "2026-12-21 00:42:16 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "2nd Test, Day 4, Adelaide Oval, Adelaide"
+                "current_score": "2nd Test, Day 5, Adelaide Oval, Adelaide"
             },
             "latest_commentary": {
                 "ball_event": [
+                    "Day 5 - Session 1: AUS needs 321 runs to win",
                     "by 6 wickets",
                     "by 10 wickets",
                     "Final Youth T20, W-U19 Asia Cup 2026",
-                    "by 8 wickets",
-                    "by 51 runs"
+                    "by 8 wickets"
                 ]
             }
         }
