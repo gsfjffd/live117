@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-22 17:41:06 UTC",
+    "timestamp": "2026-12-22 22:26:38 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "3rd ODI, Mangaung Oval, Bloemfontein"
+                "current_score": "3rd ODI, Bay Oval, Mount Maunganui"
             },
             "latest_commentary": {
                 "ball_event": [
-                    "231 runs needed in 144 balls",
                     "by 5 wickets",
                     "by 63 runs",
                     "by 6 wickets",
-                    "by 3 wickets"
+                    "by 3 wickets",
+                    "Mitchell Starc Ruled Out Of Australia vs New Zealand Boxing Day Test Match: Report"
                 ]
             }
         }
