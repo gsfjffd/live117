@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-27 02:53:30 UTC",
+    "timestamp": "2026-12-27 09:32:09 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,14 +27,14 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "2nd T20, Eden Park Outer Oval, Auckland"
+                "current_score": "Live Match Running"
             },
             "latest_commentary": {
                 "ball_event": [
                     "by 31 runs",
                     "by 5 wickets",
-                    "2nd T20, Eden Park Outer Oval, Auckland",
-                    "by 8 wickets",
+                    "93 runs needed in 142 balls",
+                    "by 22 runs",
                     "by 7 wickets"
                 ]
             }
