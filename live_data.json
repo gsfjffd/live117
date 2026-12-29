@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-29 16:37:56 UTC",
+    "timestamp": "2026-12-29 22:23:32 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "2nd T20I, \bJB Marks Oval, Potchefstroom"
+                "current_score": "Live Match Running"
             },
             "latest_commentary": {
                 "ball_event": [
                     "by 62 runs",
                     "by 191 runs",
-                    "by 5 wickets",
+                    "South Africa Women",
                     "by 9 wickets",
-                    "by 7 wickets"
+                    "by 5 wickets"
                 ]
             }
         }
