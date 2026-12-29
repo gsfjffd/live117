@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-29 08:19:32 UTC",
+    "timestamp": "2026-12-29 16:37:56 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "16th T20, Bellerive Oval, Hobart"
+                "current_score": "2nd T20I, \bJB Marks Oval, Potchefstroom"
             },
             "latest_commentary": {
                 "ball_event": [
-                    "wet outfield",
-                    "by 3 runs",
-                    "South Africa Women",
-                    "183 runs needed in 236 balls",
-                    "293 runs needed in 272 balls"
+                    "by 62 runs",
+                    "by 191 runs",
+                    "by 5 wickets",
+                    "by 9 wickets",
+                    "by 7 wickets"
                 ]
             }
         }
