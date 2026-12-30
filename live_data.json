@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-30 09:58:28 UTC",
+    "timestamp": "2026-12-30 17:27:30 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "5th List A, HPC Oval Cricket Ground, Karachi"
+                "current_score": "3rd T20I, \bJB Marks Oval, Potchefstroom"
             },
             "latest_commentary": {
                 "ball_event": [
-                    "by 62 runs",
-                    "by 191 runs",
-                    "South Africa Women",
+                    "by 83 runs",
                     "by 5 wickets",
-                    "by 6 wickets"
+                    "by 6 wickets",
+                    "by 7 wickets",
+                    "by 3 wickets"
                 ]
             }
         }
