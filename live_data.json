@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-31 10:42:00 UTC",
+    "timestamp": "2026-12-31 18:12:34 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "18th T20, Adelaide Oval, Adelaide"
+                "current_score": "Live Match Running"
             },
             "latest_commentary": {
                 "ball_event": [
-                    "113 runs needed in 60 balls",
                     "Sydney Sixers",
                     "by 7 wickets",
+                    "by 4 wickets",
                     "by 8 wickets",
-                    "James Rew Added To England Squad For 3rd Test vs South Africa"
+                    "How South Africa, Australia And New Zealand Can Qualify For WTC 2027 Final"
                 ]
             }
         }
