@@ -1,5 +1,5 @@
 {
-    "timestamp": "2027-01-01 03:58:20 UTC",
+    "timestamp": "2027-01-01 12:08:56 UTC",
     "total_matches": 3,
     "matches": [
         {
@@ -27,15 +27,15 @@
         {
             "source_url": "https://crex.com/",
             "score_summary": {
-                "current_score": "Live Match Running"
+                "current_score": "9th List A, HPC Oval Cricket Ground, Karachi"
             },
             "latest_commentary": {
                 "ball_event": [
-                    "Sydney Sixers",
-                    "by 4 wickets",
                     "by 8 wickets",
-                    "How South Africa, Australia And New Zealand Can Qualify For WTC 2027 Final",
-                    "Joe Root At No.3? England\u2019s Desperate Plan To Save South Africa Series Revealed"
+                    "by 5 wickets",
+                    "22 runs needed in 43 balls",
+                    "by 9 wickets",
+                    "How South Africa, Australia And New Zealand Can Qualify For WTC 2027 Final"
                 ]
             }
         }
